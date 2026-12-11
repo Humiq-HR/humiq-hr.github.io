@@ -393,7 +393,7 @@ body{background:var(--bg)}
 </style>
 <style>
 .ihero.cen{display:block;min-height:0;padding:56px 24px 70px;text-align:center;background:radial-gradient(50% 70% at 50% 40%,rgba(91,211,166,.16),transparent 70%),#070D14}
-.gbg{position:absolute;inset:0;pointer-events:none}.gbg svg.pic{width:100%;height:100%;display:block}
+.gbg{position:absolute;inset:0;display:grid;place-items:center;opacity:.28;pointer-events:none}.gbg svg.pic{width:min(900px,120%);height:auto}
 .cen-t{position:relative;max-width:860px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:14px}
 .badge2{font:600 13px Inter,'IBM Plex Sans Arabic',sans-serif;color:#5BD3A6;border:1px solid rgba(91,211,166,.4);border-radius:99px;padding:4px 14px;background:rgba(91,211,166,.08)}
 .ihero.cen h1{border:0;padding:0;margin:0;font:700 clamp(30px,4vw,48px)/1.25 'IBM Plex Sans Arabic',sans-serif;color:#fff}.ihero.cen h1 em{font-style:normal;color:#5BD3A6}
@@ -548,11 +548,10 @@ compliance:`<div class="ph"><div><h3>التوطين لكل مهنة</h3><p class
 ${saud.length?`<div class="cmp">${saud.map(r=>{const st=sStat(r),c={ok:'#5BD3A6',ba:'#F2736C',wa:'#F4B740'}[st[1]]||'#5B7184';return`<div class="cr"><div class="crh"><b>${escH(r.occupation_group)}</b>${pill(escH(st[0]),st[1])}</div><div class="crb"><i style="width:${Math.min(100,r.current_pct)}%;background:${c}"></i>${r.required_pct!=null?`<u style="inset-inline-start:${r.required_pct}%"></u>`:''}</div><small class="muted">${r.saudis} سعودي من ${r.total} · الحالية ${r.current_pct}%${r.required_pct!=null?' · المطلوبة '+Number(r.required_pct)+'%':''}</small></div>`}).join('')}</div>`:'<p class="muted">حدّد المهنة في ملفات الموظفين عشان نحسب التوطين لكل مهنة.</p>'}
 <a class="btn" href="#tawteen-professions" style="display:inline-flex;align-items:center;text-decoration:none;margin-top:12px">صفحة التوطين الكاملة ←</a>`};
 return `<div class="ih ih3">
-<section class="ihero cen" id="i-top"><div class="gbg">${LOGOBG}</div><div class="cen-t"><span class="hday">${escH(new Intl.DateTimeFormat('ar-SA-u-ca-gregory-nu-latn',{weekday:'long',day:'numeric',month:'long'}).format(new Date()))} · ${hi}، ${first}</span>
-<span class="badge2">HUMIQ · مركز الذكاء</span>
-<h1>وش تبين تعرفين عن <em>${escH(co?.name_ar||'شركتك')}</em> اليوم؟</h1>
-<form class="iask big" id="askf"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5BD3A6" stroke-width="2" stroke-linecap="round" style="margin-inline-start:12px;flex:none"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg><label for="askq" style="position:absolute;width:1px;height:1px;overflow:hidden">اسأل HUMIQ</label><input id="askq" placeholder="اسأل، حلّل، قارن… مثل: مين في إجازة اليوم؟" autocomplete="off"><button class="askb">اسأل HUMIQ</button></form>
-<div id="i-copilot" class="chips3">${['كم موظف عندي؟','وضع التوطين','مين في إجازة اليوم؟','وش الطلبات المعلّقة؟'].map(c=>`<button class="ichip" type="button" data-ask="${c}">${c}</button>`).join('')}</div><div class="ans" id="ans" role="status"></div></div></section>
+<section class="ihero" id="i-top"><div class="ihero-t"><span class="hday">${escH(new Intl.DateTimeFormat('ar-SA-u-ca-gregory-nu-latn',{weekday:'long',day:'numeric',month:'long'}).format(new Date()))} · ${hi}، ${first}</span>
+<h1>HUMIQ<span>مركز الذكاء</span></h1><p class="l2">${escH(co?.name_ar||'')} · حوّل بيانات موظفيك إلى قرارات.</p>
+<form class="iask big" id="askf"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5BD3A6" stroke-width="2" stroke-linecap="round" style="margin-inline-start:10px;flex:none"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg><label for="askq" style="position:absolute;width:1px;height:1px;overflow:hidden">اسأل HUMIQ</label><input id="askq" placeholder="اسأل HUMIQ… مثل: مين في إجازة اليوم؟" autocomplete="off"><button aria-label="إرسال"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></button></form>
+<div id="i-copilot">${['كم موظف عندي؟','وضع التوطين','مين في إجازة اليوم؟','وش الطلبات المعلّقة؟'].map(c=>`<button class="ichip" type="button" data-ask="${c}">${c}</button>`).join('')}</div><div class="ans" id="ans" role="status"></div></div>${GLOBE}</section>
 <div class="ikp lift">${K.map(k=>`<a class="ik" href="${k[4]}"><span class="iki">${IK[k[0]]}</span><b class="num">${k[1]}</b><p>${k[2]}</p><small>${k[3]}</small></a>`).join('')}</div>
 ${E.length?'':`<div class="ic onb"><div><b>ابدأ بإضافة موظفينك</b><p class="muted">أضفهم واحد واحد، أو ارفع ملف Excel، وكل الأرقام هنا تتحدث تلقائياً.</p></div><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn p" data-act="addEmp">+ موظف جديد</button><button class="btn" data-act="import">استيراد من Excel</button></div></div>`}
 <div class="eyb">اليوم</div>
