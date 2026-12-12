@@ -669,6 +669,99 @@ input,select,textarea{color:#0E2A3A}
 .pxin{gap:16px}
 @media(max-width:1000px){.pxov{grid-template-columns:repeat(2,minmax(0,1fr))}.pxmeth{grid-template-columns:1fr}}
 @media(max-width:600px){.pxov,.pxm,.pxw{grid-template-columns:1fr}.pxoh{flex-wrap:wrap}.pxw{grid-template-columns:1fr}.pxo b.num{font-size:22px}}
+/* ===== Refinement v2: unified scale, compact hero, strategic KPIs, insights ===== */
+:root{--r-card:16px;--pad-card:20px;--gap:16px;--h2:17px}
+/* unified cards */
+.ic,.icx-p,.card,.icx-card,.hxb,.ik,.hxsk,.hxk{border-radius:var(--r-card)!important}
+.ic,.icx-p{padding:var(--pad-card)!important}
+.ich h2,.icx-p>h2,.ic h2{font-size:var(--h2)!important;font-weight:700!important;line-height:1.4}
+.icx-p>h2{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.icx-p>h2 .icx-r{margin-inline-start:auto}
+.icx-p+.icx-p,.icx-p+.ohg2,.ohg2+.icx-p{margin-top:var(--gap)}
+.eyb{margin:24px 2px 10px!important;font-size:13px!important;font-weight:700;color:#3B4A52!important;letter-spacing:0}
+.eyb::after{content:'';flex:1;height:1px;background:#E3E9E6}
+.ilink{font-size:13px;color:#14A88A;text-decoration:none;font-weight:600;white-space:nowrap}
+/* compact home hero */
+.ih3 .ihero{min-height:0!important;padding:0!important;grid-template-columns:minmax(0,1.7fr) minmax(0,.7fr)!important;border-radius:var(--r-card)!important}
+.ih3 .ihero-t{padding:22px 26px!important}
+.ih3 .ihero h1{font-size:26px!important;line-height:1.2!important;margin:6px 0 0!important;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-inline-start-width:3px!important}
+.ih3 .ihero h1 span{display:inline!important;font-size:22px!important;margin:0!important}
+.ih3 .ihero .l2{margin:4px 0 12px!important;font-size:14px}
+.ih3 .ihero .iask.big{max-width:none;padding:5px!important;border-radius:14px!important}
+.ih3 .ihero .iask.big input{height:42px!important;font-size:15px!important}
+.ih3 .ihero .ichip{padding:4px 12px;font-size:12.5px}
+.ih3 .ihero svg.pic{max-height:200px;width:auto;margin:auto;opacity:.92}
+.ikp.lift,.ikp{margin:0!important}
+.ikp .ik{padding:14px 16px!important}
+/* strategic KPI row */
+.hxst{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.hxsk{display:flex;flex-direction:column;gap:4px;background:#FFFFFF;border:1px solid #E3E9E6;padding:16px;text-decoration:none;color:#0E2A3A;transition:border-color .15s,box-shadow .15s;position:relative}
+.hxsk::before{content:'';position:absolute;inset-inline-start:0;top:16px;bottom:16px;width:3px;border-radius:3px;background:#1FAE8A}
+.hxsk:hover{border-color:#1FAE8A;box-shadow:0 6px 18px rgba(14,42,58,.07)}
+.hxsl{font-size:12.5px;color:#5F6E76;display:flex;align-items:center;gap:6px;justify-content:space-between}
+.hxsl .hxc{font-style:normal;padding:0 6px;font-size:10.5px}
+.hxsv{font:700 26px/1.15 Inter,'IBM Plex Sans Arabic',sans-serif;letter-spacing:-.3px}.hxsv small{font-size:13px;font-weight:600;color:#5F6E76;margin-inline-start:3px}
+.hxsv.na{font-size:17px;color:#8A97A0;font-weight:600}
+.hxsd{display:flex;flex-direction:column;gap:2px;font-size:12px;color:#5F6E76}.hxsd em{font-style:normal}
+.hxd{font:600 12px Inter,sans-serif;direction:ltr;align-self:flex-start}.hxd.up{color:#118A6E}.hxd.dn{color:#C2413A}.hxd.fl{color:#8A97A0}
+/* health */
+.hxh{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.hxh .ring{flex:none}
+.hxhl{flex:1;min-width:240px;display:flex;flex-direction:column;gap:2px}
+.hxhr{display:grid;grid-template-columns:minmax(110px,150px) minmax(0,1fr) 64px;gap:4px 12px;align-items:center;padding:6px 8px;border-radius:10px;text-decoration:none;color:#0E2A3A}
+.hxhr:hover{background:#F3FAF7}
+.hxhr span{font-size:13.5px;font-weight:500}
+.hxhr i{height:8px;border-radius:8px;background:#EEF3F1;overflow:hidden;display:block}.hxhr i u{display:block;height:100%;border-radius:8px}
+.hxhr b{font-size:13.5px;text-align:end}.hxhr.na b{color:#8A97A0;font-weight:500;font-size:12px}
+.hxhr small{grid-column:1/-1;font-size:11.5px;color:#5F6E76;margin-top:-2px}
+.hxhs .ring{width:168px}
+/* insights */
+.hxtabs{display:flex;gap:4px;border-bottom:1px solid #E3E9E6;margin:-2px 0 14px;overflow-x:auto}
+.hxtab{border:0;background:none;padding:8px 14px;color:#5F6E76;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;font:inherit;font-size:14px;display:flex;gap:6px;align-items:center;white-space:nowrap}
+.hxtab span{font:600 11px Inter,sans-serif;background:#EEF3F1;border-radius:999px;padding:1px 7px}
+.hxtab.on{color:#0E2A3A;font-weight:700;border-bottom-color:#1FAE8A}
+.hxig{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.hxins[data-f=risk] .hxi:not(.k-risk),.hxins[data-f=insight] .hxi:not(.k-insight),.hxins[data-f=rec] .hxi:not(.k-rec){display:none}
+.hxi{border:1px solid #E3E9E6;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;background:#FFFFFF;border-inline-start:4px solid #B8C4C0}
+.hxi.s-h{border-inline-start-color:#E0564D}.hxi.s-m{border-inline-start-color:#D9961A}.hxi.k-insight.s-l,.hxi.k-rec.s-l{border-inline-start-color:#1FAE8A}
+.hxih{display:flex;align-items:center;justify-content:space-between;gap:8px}.hxih small{font-size:11.5px;color:#5F6E76}
+.hxi h3{margin:0;font-size:15px;line-height:1.5;color:#0E2A3A}
+.hxi dl{margin:0;display:flex;flex-direction:column;gap:6px}
+.hxi dl>div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:8px;font-size:13px}
+.hxi dt{color:#5F6E76;font-size:12px;padding-top:1px}.hxi dd{margin:0;color:#3B4A52;line-height:1.6}
+.hxid{display:flex;flex-wrap:wrap;gap:6px}
+.hxid span{display:inline-flex;gap:6px;align-items:baseline;background:#F3F7F5;border-radius:8px;padding:3px 9px}
+.hxid small{color:#5F6E76;font-size:11.5px}.hxid b{font-size:12.5px;color:#0E2A3A}
+.hxif{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px dashed #E3E9E6;padding-top:8px}
+.hxif a{font-size:13px;color:#14A88A;font-weight:600;text-decoration:none}
+.hxis{display:flex;gap:4px;flex-wrap:wrap}.hxis .hxc{font-size:11px;padding:1px 8px}
+.hxc.ins{color:#0E7C92;background:#E6F6F9;border-color:#BCE5EE}.hxc.rec{color:#118A6E;background:#E8F7F1;border-color:#BFE9DA}
+.hxmore{margin-top:12px;align-self:flex-start;text-decoration:none}
+.hxins{display:flex;flex-direction:column}
+/* intelligence center compact */
+.icx-hero{padding:20px 24px!important;gap:16px!important}
+.icx-hero h1{font-size:clamp(24px,2.4vw,30px)!important;margin:8px 0 6px!important}
+.icx-hero p{font-size:14px;line-height:1.7}
+.icx-hero .icx-rd{padding:14px 16px!important}
+.icx-grid{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:12px!important}
+.icx-card{padding:16px!important}
+.icx-card.wide{grid-column:auto!important}
+.icx-card h2{font-size:15.5px!important;margin:4px 0!important}
+.icx-card p{font-size:12.5px!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:0 0 8px!important}
+.hxmapd{margin-top:var(--gap)}
+.hxmapd>summary{cursor:pointer;font-size:var(--h2);font-weight:700;color:#0E2A3A;list-style:none;display:flex;align-items:center;gap:10px}
+.hxmapd>summary::-webkit-details-marker{display:none}
+.hxmapd>summary::after{content:'عرض ▾';margin-inline-start:auto;font-size:13px;color:#14A88A;font-weight:600}
+.hxmapd[open]>summary::after{content:'إخفاء ▴'}
+.hxmapd[open]>summary{margin-bottom:12px}
+.hxmapd>section{margin:0!important;border:0!important;padding:0!important;box-shadow:none!important}
+/* sidebar groups */
+.top .sh2{margin-top:10px}
+.top .sn.sub{padding-inline-start:22px;font-size:14px}
+/* responsive */
+@media(max-width:1300px){.hxst{grid-template-columns:repeat(3,minmax(0,1fr))}.icx-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:900px){.hxig{grid-template-columns:minmax(0,1fr)}.ih3 .ihero{grid-template-columns:minmax(0,1fr)!important}.ih3 .ihero svg.pic{display:none}.icx-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:600px){.hxst{grid-template-columns:repeat(2,minmax(0,1fr))}.hxsv{font-size:22px}.icx-grid{grid-template-columns:minmax(0,1fr)!important}.ih3 .ihero-t{padding:16px!important}.ih3 .ihero h1{font-size:22px!important}.ih3 .ihero h1 span{font-size:18px!important}.hxi dl>div{grid-template-columns:minmax(0,1fr)}.hxhr{grid-template-columns:minmax(90px,1fr) minmax(0,1fr) 56px}}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.47.10/dist/umd/supabase.min.js"></script>
 <script>
@@ -814,16 +907,19 @@ ${saud.length?`<div class="cmp">${saud.map(r=>{const st=sStat(r),c={ok:'#1FAE8A'
 <a class="btn" href="#tawteen-professions" style="display:inline-flex;align-items:center;text-decoration:none;margin-top:12px">صفحة التوطين الكاملة ←</a>`};
 return `<div class="ih ih3">
 <section class="ihero" id="i-top"><div class="ihero-t"><span class="hday">${escH(new Intl.DateTimeFormat('ar-SA-u-ca-gregory-nu-latn',{weekday:'long',day:'numeric',month:'long'}).format(new Date()))} · ${hi}، ${first}</span>
-<h1>HUMIQ<span>مركز الذكاء</span></h1><p class="l2">${escH(co?.name_ar||'')} · حوّل بيانات موظفيك إلى قرارات.</p>
+<h1>HUMIQ<span>لوحة القيادة التنفيذية</span></h1><p class="l2">${escH(co?.name_ar||'')} · حوّل بيانات موظفيك إلى قرارات.</p>
 <form class="iask big" id="askf"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1FAE8A" stroke-width="2" stroke-linecap="round" style="margin-inline-start:10px;flex:none"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg><label for="askq" style="position:absolute;width:1px;height:1px;overflow:hidden">اسأل HUMIQ</label><input id="askq" placeholder="اسأل HUMIQ… مثل: مين في إجازة اليوم؟" autocomplete="off"><button aria-label="إرسال"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></button></form>
 <div id="i-copilot">${['كم موظف عندي؟','وضع التوطين','مين في إجازة اليوم؟','وش الطلبات المعلّقة؟'].map(c=>`<button class="ichip" type="button" data-ask="${c}">${c}</button>`).join('')}</div><div class="ans" id="ans" role="status"></div></div>${GLOBE}</section>
-<div class="ikp lift">${K.map(k=>`<a class="ik" href="${k[4]}"><span class="iki">${IK[k[0]]}</span><b class="num">${k[1]}</b><p>${k[2]}</p><small>${k[3]}</small></a>`).join('')}</div>
+<div class="eyb">المؤشرات الاستراتيجية · آخر 12 شهر</div>
+${HX.strat()}
+<div class="eyb">العمليات اليوم</div>
+<div class="ikp">${K.map(k=>`<a class="ik" href="${k[4]}"><span class="iki">${IK[k[0]]}</span><b class="num">${k[1]}</b><p>${k[2]}</p><small>${k[3]}</small></a>`).join('')}</div>
 ${E.length?'':`<div class="ic onb"><div><b>ابدأ بإضافة موظفينك</b><p class="muted">أضفهم واحد واحد، أو ارفع ملف Excel، وكل الأرقام هنا تتحدث تلقائياً.</p></div><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn p" data-act="addEmp">+ موظف جديد</button><button class="btn" data-act="import">استيراد من Excel</button></div></div>`}
-<div class="eyb">اليوم</div>
-<div class="row2">
+<div class="row2" style="margin-top:var(--gap)">
 <div class="ic"><div class="ich"><h2>قراراتك اليوم</h2>${real}</div>${dec.length?dec.map(d=>`<a class="dc ${d[6]}" href="${d[5]}"><span class="dcl" style="background:${GC[d[0]]}"></span><span class="dct"><small style="color:${GC[d[0]]}">${d[1]}</small><b>${d[2]}</b><small>${d[3]}</small></span><span class="dcb">${d[4]} ←</span></a>`).join(''):`<div class="calm">${IK.alert}<b>ما فيه شي يحتاج قرارك اليوم</b><small class="muted">بننبهك هنا أول ما يجي طلب أو تنبيه.</small></div>`}</div>
-<div class="ic" id="i-health"><div class="ich"><h2>صحة المنظمة</h2>${demo}</div><div class="hz">${ring(82,150,'82<small>/100</small>')}<div style="flex:1;min-width:180px">${[['الاحتفاظ بالمواهب',87],['الأداء',80],['كفاءة القوى العاملة',85],['ارتباط الموظفين',76],['الهيكل التنظيمي',83]].map(b=>`<div class="ibr"><span>${b[0]}</span><i><u style="width:${b[1]}%"></u></i><b class="num">${b[1]}</b></div>`).join('')}</div></div></div>
+<div class="ic" id="i-health">${(()=>{const H=HX.health();return`<div class="ich"><h2>صحة المنظمة <span class="hxc ${H.band[1]}" style="font-size:12px"><i></i>${H.band[0]}</span></h2><a class="ilink" href="#intelligence-health">التفاصيل ←</a></div>${HX.healthBody(H,false)}<p class="muted" style="font-size:12px;margin:6px 0 0">محسوب من ${H.n} من ${H.t} مؤشرات متاحة في بياناتك.</p>`})()}</div>
 </div>
+<div style="margin-top:var(--gap)">${HX.insV(4)}</div>
 <div class="eyb">محركات HUMIQ</div>
 <section class="ic engc" id="i-engines"><div class="etabs" role="tablist">${ENG.map((e,i)=>`<button type="button" role="tab" class="etab${e[0]===engTab?' on':''}" data-eng="${e[0]}"><b>${e[1]}</b><small><i class="${e[3]?'live':''}"></i>${e[2]}</small></button>`).join('')}</div>
 ${ENG.map(e=>`<div class="epanel${e[0]===engTab?'':' hide'}" data-eng="${e[0]}" id="${e[0]==='intel'?'i-turnover':e[0]==='workforce'?'i-analytics':'i-'+e[0]}">${P[e[0]]}</div>`).join('')}</section>
@@ -880,16 +976,16 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')D.classList.remove('
 
 const ico=['M4 6h16M4 12h16M4 18h10','M12 3v18M3 12h18','M5 12l4 4L19 6','M4 20V10M10 20V4M16 20v-8M22 20H2','M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2','M3 7h18v13H3zM8 7V4h8v3'];
 const tabs=document.getElementById('tabs');
-const SI={home:'M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z',heart:'M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z',chart:'M4 20V10M10 20V4M16 20v-8M22 20H2',spark:'M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z',chat:'M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z',shield:'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z',forms:'M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h5'};
+const SI={home:'M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z',heart:'M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z',chart:'M4 20V10M10 20V4M16 20v-8M22 20H2',spark:'M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z',chat:'M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z',users:'M16 19v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1M9 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6M22 19v-1a4 4 0 0 0-3-3.9M16 4.1a3 3 0 0 1 0 5.8',trend:'M3 17l6-6 4 4 8-8M14 7h7v7',brief:'M3 7h18v13H3zM8 7V4h8v3',shield:'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z',forms:'M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h5'};
 const sic=k=>`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${SI[k]}"/></svg>`;
 tabs.classList.add('snav');
-tabs.innerHTML=`<a class="sn icx-nav" href="#intelligence" data-k="intelligence"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2a7 7 0 0 0-4 12.7V18h8v-3.3A7 7 0 0 0 12 2zM9 22h6"/></svg><span>مركز التحليلات الذكية</span></a><div class="sh2">ذكاء HUMIQ</div>`+[['home','home','مركز الذكاء',''],['home','heart','صحة المنظمة','i-health'],['home','chart','تحليلات الموظفين','i-analytics'],['home','spark','الرؤى الاستراتيجية','i-turnover'],['home','chat','اسأل HUMIQ','i-copilot'],['tawteen-professions','shield','الامتثال والتوطين','']].map(n=>`<a class="sn" href="#${n[3]||n[0]}"${n[3]?` data-scroll="${n[3]}"`:` data-k="${n[0]}"`}>${sic(n[1])}${n[2]}</a>`).join('')
+tabs.innerHTML=`<a class="sn" href="#home" data-k="home">${sic('home')}لوحة القيادة</a><div class="sh2">ذكاء HUMIQ</div><a class="sn icx-nav" href="#intelligence" data-k="intelligence"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2a7 7 0 0 0-4 12.7V18h8v-3.3A7 7 0 0 0 12 2zM9 22h6"/></svg><span>مركز التحليلات الذكية</span></a>`+[['intelligence-health','heart','صحة المنظمة'],['intelligence-people','chart','تحليلات الموظفين'],['intelligence-workforce','users','ذكاء القوى العاملة'],['intelligence-predictive','trend','الذكاء التنبؤي'],['intelligence-executive','brief','الرؤى التنفيذية']].map(n=>`<a class="sn" href="#${n[0]}" data-k="${n[0]}">${sic(n[1])}${n[2]}</a>`).join('')+`<a class="sn" href="#i-copilot" data-scroll="i-copilot">${sic('chat')}اسأل HUMIQ</a>`
 +`<div class="sh2">أقسام الموارد البشرية</div>`+G.map(g=>`<details class="dep2" data-g2="${g.id}"><summary class="sn"><i class="dot2" style="background:${GC[g.id]}"></i>${g.n}<svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary><div class="subs2"><a class="sl" href="#${g.id}" data-k="${g.id}" style="color:${GC[g.id]}">كل ${g.n}</a>${g.i.map(it=>`<a class="sl" href="#${g.id}-${it[0]}" data-k="${g.id}-${it[0]}">${it[1]}</a>`).join('')}</div></details>`).join('')
-+`<a class="sn" href="#forms" data-k="forms">${sic('forms')}النماذج</a><a class="sn" href="#report" data-k="report">${sic('forms')}تقرير PDF</a>`;
++`<div class="sh2">الأدوات</div><a class="sn" href="#forms" data-k="forms">${sic('forms')}النماذج</a><a class="sn" href="#report" data-k="report">${sic('forms')}تقرير PDF</a>`;
 document.querySelector('.toprow').insertAdjacentHTML('afterbegin',`<a class="logo2" href="#home" aria-label="HUMIQ الرئيسية"><svg width="38" height="40" viewBox="0 0 50 52" aria-hidden="true"><circle cx="25" cy="8" r="7.5" fill="#FFFFFF"/><rect x="3" y="31" width="11" height="21" rx="5.5" fill="#2F9E7C"/><rect x="19.5" y="21" width="11" height="31" rx="5.5" fill="#1FAE8A"/><rect x="36" y="11" width="11" height="41" rx="5.5" fill="#1FAE8A"/></svg><span><b>HUMIQ</b><small>Human Intelligence, Elevated.</small></span></a>`);
 for(const d of tabs.querySelectorAll('.dep2'))d.addEventListener('toggle',()=>{if(d.open)for(const o of tabs.querySelectorAll('.dep2'))if(o!==d)o.open=false});
 const markSide=()=>{const h=location.hash.slice(1)||'home',g=h.split('-')[0];
-  for(const a of tabs.querySelectorAll('[data-k]'))a.classList.toggle('on',a.dataset.k===h||(a.dataset.k==='intelligence'&&g==='intelligence'));
+  for(const a of tabs.querySelectorAll('[data-k]'))a.classList.toggle('on',a.dataset.k===h||(a.dataset.k==='intelligence'&&(h==='intelligence'||h==='intelligence-data')));
   for(const d of tabs.querySelectorAll('.dep2')){if(d.dataset.g2===g)d.open=true;else if(innerWidth<=900&&d.open)d.open=false;d.querySelector('summary').classList.toggle('on',d.dataset.g2===g&&!d.open)}};
 addEventListener('hashchange',markSide);
 let engTab='intel';
@@ -1162,7 +1258,7 @@ ${mod==='predictive'?'<p class="hxn">التوقعات تُبنى دائماً ع
 ${F.st!=='cur'?'<p class="hxn">فلتر الحالة ينطبق على مؤشرات الوضع الحالي. الدوران والاحتفاظ والمغادرات تظهر "غير متاح" لأن المغادرين ليسوا ضمن هذه الحالة.</p>':''}
 ${F.dept!=='all'?'<p class="hxn">نسب التوطين المطلوبة تُقاس نظامياً على مستوى المنشأة، لذلك تبقى فجوات المهن محسوبة على الشركة كاملة.</p>':''}</section>`};
 /* إدراج الشريط بعد مسار التنقل في أي صفحة */
-HX.inject=(h,mod)=>{const b=HX.bar(mod),i=mod==='center'?h.indexOf('</header>')+3:h.indexOf('</nav>');if(i>-1)return h.slice(0,i+6)+b+h.slice(i+6);const j=h.indexOf('>');return h.slice(0,j+1)+b+h.slice(j+1)};
+HX.inject=(h,mod,ex='')=>{const b=HX.bar(mod)+ex,i=mod==='center'?h.indexOf('</header>')+3:h.indexOf('</nav>');if(i>-1)return h.slice(0,i+6)+b+h.slice(i+6);const j=h.indexOf('>');return h.slice(0,j+1)+b+h.slice(j+1)};
 
 /* ---- صفحة طبقة البيانات ---- */
 HX.dataV=()=>{const R=HX.src(),K=HX.kpis(),cnt=st=>R.filter(s=>s.st===st).length,B=emps,cur=B.filter(e=>e.status!=='منتهي الخدمة');
@@ -1181,6 +1277,81 @@ ${K.map(k=>`<tr><td><b>${escH(k.n)}</b></td><td class="num" style="white-space:n
 <section class="icx-p"><h2>البنية</h2><ul class="hxarch"><li><b>المحوّل (Adapter)</b><span>يقرأ من HR Core على Supabase. أي مصدر جديد (حضور، مسيّرات، توظيف) يُضاف كمحوّل مستقل بدون تعديل الوحدات.</span></li><li><b>الفلاتر العامة</b><span>الفترة والإدارة والموقع والحالة محفوظة مرة وحدة وتطبّق على كل الوحدات.</span></li><li><b>محرك المؤشرات</b><span>دالة واحدة تحسب العدد والتعيينات والمغادرات والدوران والاحتفاظ والغياب والتكلفة والتوطين لأي فترة.</span></li><li><b>الحالة</b><span>كل مؤشر يعرف مصادره؛ إذا المصدر غير متصل أو ناقص يظهر ذلك مع السبب بدل رقم تقديري.</span></li></ul></section>
 <p class="icx-note">لا يعرض النظام أي رقم تقديري على أنه بيانات فعلية. المؤشر اللي مصدره غير متصل يظهر "غير متاح" مع السبب.</p></div>`,'data')};
 
+/* ===== HX: صحة المنظمة الموحّدة + المؤشرات الاستراتيجية + الرؤى والمخاطر والتوصيات ===== */
+HX.nf=(v,d=1)=>v==null||isNaN(v)?'—':new Intl.NumberFormat('en-US',{maximumFractionDigits:d}).format(v);
+/* مؤشر صحة المنظمة: متوسط المؤشرات المتاحة فقط (0–100). المؤشر اللي مصدره غير متصل يظهر "غير متاح" ولا يدخل في المتوسط */
+HX.health=(P=emps)=>{const T=today(),cur=P.filter(e=>e.status!=='منتهي الخدمة'),y=HX.period(HX.d(T,-364),T,P),I=[];
+  const add=(k,n,v,raw,why,link)=>I.push({k,n,v:v==null||isNaN(v)?null:Math.max(0,Math.min(100,v)),raw,why,link});
+  add('ret','الاحتفاظ بالموظفين',y.ret,y.ret==null?null:HX.nf(y.ret)+'%',y.ret==null?HX.tWhy(P):'موظفو بداية السنة الباقون حتى اليوم','#intelligence-people');
+  const st=cur.length?cur.filter(e=>e.hire_date&&e.hire_date<=HX.d(T,-365)).length/cur.length*100:null;
+  add('stab','الاستقرار الوظيفي',st,st==null?null:HX.nf(st)+'%',st==null?'لا يوجد موظفون':'نسبة من أمضوا سنة أو أكثر','#intelligence-health');
+  const lv=(HX.baseL||L).length;
+  add('att','الحضور والانتظام',lv&&y.abs!=null?100-y.abs*20:null,lv&&y.abs!=null?'غياب '+HX.nf(y.abs,2)+'%':null,lv?'100 ناقص (معدل الغياب × 20): غياب 5% يساوي صفر':'لا توجد إجازات مسجّلة','#intelligence-people');
+  const R=saud.filter(r=>r.required_pct!=null),ok=R.filter(r=>sStat(r)[1]==='ok').length;
+  add('taw','الامتثال للتوطين',R.length?ok/R.length*100:null,R.length?ok+' من '+R.length+' مهن':null,R.length?'نسبة المهن اللي تحقق النسبة المطلوبة (على مستوى المنشأة)':'لا توجد قرارات توطين','#tawteen-professions');
+  const sv=cur.length?cur.filter(e=>e.department_id&&e.manager_id).length/cur.length*100:null;
+  add('org','اكتمال الهيكل',sv,sv==null?null:HX.nf(sv)+'%','موظفون لهم إدارة ومدير مباشر','#intelligence-health');
+  add('perf','الأداء',null,null,'لا توجد تقييمات أداء','#performance');
+  add('eng','الارتباط الوظيفي',null,null,'لا توجد استبيانات ارتباط','#od');
+  const av=I.filter(x=>x.v!=null),score=av.length?Math.round(av.reduce((t,x)=>t+x.v,0)/av.length):null;
+  const band=score==null?['غير متاح','empty']:score>=80?['قوي','on']:score>=65?['جيد','on']:score>=50?['يحتاج انتباه','part']:['حرج','low'];
+  return{score,band,I,n:av.length,t:I.length}};
+HX.hcol=v=>v==null?'#C9D3CF':v>=75?'#1FAE8A':v>=55?'#D9961A':'#E0564D';
+HX.ring=(v,sz,lab)=>`<div class="ring" style="width:${sz}px;height:${sz}px;background:conic-gradient(${HX.hcol(v)} 0 ${v}%,#E6EDEA 0)"><span><b class="num">${lab}</b></span></div>`;
+HX.healthBody=(H,big)=>`<div class="hxh">${HX.ring(H.score??0,big?168:140,H.score==null?'—':H.score+'<small>/100</small>')}<div class="hxhl">${H.I.map(x=>`<a class="hxhr${x.v==null?' na':''}" href="${x.link}" title="${escH(x.why)}"><span>${escH(x.n)}</span><i><u style="width:${x.v??0}%;background:${HX.hcol(x.v)}"></u></i><b class="num">${x.v==null?'غير متاح':Math.round(x.v)}</b><small>${escH(x.raw?x.raw+' · '+x.why:x.why)}</small></a>`).join('')}</div></div>`;
+HX.healthV=()=>{const H=HX.health();return`<section class="icx-p hxhs"><h2>مؤشر صحة المنظمة <span class="hxc ${H.band[1]}"><i></i>${H.band[0]}</span><span class="icx-r">محسوب من ${H.n} من ${H.t} مؤشرات متاحة · آخر 12 شهر</span></h2>${HX.healthBody(H,true)}<p class="muted" style="font-size:12px;margin:8px 0 0">المؤشر = متوسط المؤشرات المتاحة فقط. الأداء والارتباط يدخلون الحساب تلقائياً بعد بناء قسميهم.</p></section>`};
+
+/* المؤشرات الاستراتيجية للوحة القيادة: آخر 12 شهر مقابل الـ 12 اللي قبلها، كل الشركة */
+HX.strat=()=>{const T=today(),s=HX.d(T,-364),p=HX.period(s,T,emps),ps=HX.d(s,-365),q=HX.period(ps,HX.d(s,-1),emps),tw=HX.tWhy(emps);
+  const dl=(a,b,good,unit,d=1)=>{if(a==null||b==null)return'';const v=a-b;if(Math.abs(v)<1e-9)return`<span class="hxd fl">• بدون تغيير</span>`;const up=v>0,ok=up===(good==='up');return`<span class="hxd ${ok?'up':'dn'}">${up?'▲':'▼'} ${HX.nf(Math.abs(v),d)}${unit}</span>`};
+  const growth=p.hcS?(p.hc-p.hcS)/p.hcS*100:null;
+  const C=[
+   ['عدد الموظفين',p.hc,'',dl(p.hc,q.hc,'up','',0),growth==null?'على رأس العمل':`نمو ${growth>=0?'+':''}${HX.nf(growth)}% خلال 12 شهر`,'#intelligence-people',null],
+   ['معدل الدوران',p.turn,'%',dl(p.turn,q.turn,'down',' نقطة'),p.turn==null?tw:`${p.nX} مغادرة خلال 12 شهر`,'#intelligence-people',p.turn==null?'na':null],
+   ['معدل الاحتفاظ',p.ret,'%',dl(p.ret,q.ret,'up',' نقطة'),p.ret==null?tw:'من موظفي بداية الفترة','#intelligence-people',p.ret==null?'na':null],
+   ['نسبة التوطين',p.sp,'%',dl(p.sp,q.sp,'up',' نقطة'),`${p.sa} سعودي من ${p.hc}`,'#tawteen-professions',null],
+   ['معدل الغياب',(HX.baseL||L).length?p.abs:null,'%',(HX.baseL||L).some(l=>l.raw?.start_date&&l.raw.start_date<s)?dl(p.abs,q.abs,'down',' نقطة',2):'',(HX.baseL||L).length?'إجازات مرضية وبدون راتب':'لا توجد إجازات مسجّلة','#intelligence-people',(HX.baseL||L).length?'part':'na'],
+   ['تكلفة الرواتب',p.salN?p.cost:null,' ريال',p.salN&&q.salN?dl(p.cost/1000,q.cost/1000,'down','K',0):'',p.salN?'الراتب الأساسي فقط':'لا توجد رواتب مسجّلة','#intelligence-workforce',p.salN?'part':'na']];
+  return`<div class="hxst">${C.map(c=>`<a class="hxsk" href="${c[5]}"><span class="hxsl">${c[0]}${c[6]==='part'?'<i class="hxc part"><i></i>جزئي</i>':''}</span>${c[1]==null?`<b class="hxsv na">غير متاح</b>`:`<b class="hxsv num">${c[2]===' ريال'?HX.nf(c[1],0):HX.nf(c[1],c[0]==='معدل الغياب'?2:c[2]==='%'?1:0)}<small>${c[2]===' ريال'?'ريال':c[2]}</small></b>`}<span class="hxsd">${c[1]==null?'':c[3]}<em>${escH(c[4])}</em></span></a>`).join('')}</div>`};
+
+/* الرؤى والمخاطر والتوصيات: كل بند له سبب، وبيانات داعمة، ومصدر، وإجراء مقترح. محسوبة من البيانات الفعلية فقط */
+HX.insights=()=>{const T=today(),P=emps,cur=P.filter(e=>e.status!=='منتهي الخدمة'),X=[],unit=e=>HX.deptOf(e);
+  const push=o=>X.push(o);
+  for(const r of saud){const st=sStat(r)[1];if(st==='ba')push({k:'risk',s:'h',t:`مهنة ${r.occupation_group} أقل من نسبة التوطين المطلوبة`,why:`النسبة الحالية ${r.current_pct}% والمطلوبة ${Number(r.required_pct)}%.`,data:[['السعوديون',`${r.saudis} من ${r.total}`],['المطلوب إضافته',`${r.saudis_needed} سعودي`]],act:`توظيف ${r.saudis_needed} سعودي في ${r.occupation_group}، أو مراجعة تصنيف المسميات في هذي المهنة.`,src:['emp','taw'],link:'#tawteen-professions'});
+    else if(st==='wa')push({k:'risk',s:'m',t:`مهنة ${r.occupation_group} على حافة نسبة التوطين`,why:`مغادرة سعودي واحد تنزل النسبة تحت المطلوب (${Number(r.required_pct)}%).`,data:[['الحالية',r.current_pct+'%'],['السعوديون',`${r.saudis} من ${r.total}`]],act:'أولوية احتفاظ للسعوديين في هذي المهنة، وتخصيص الوظيفة الشاغرة القادمة لسعودي.',src:['emp','taw'],link:'#tawteen-professions'})}
+  const tok=HX.tOK(P),und=HX.undated(P);
+  if(!tok&&und)push({k:'rec',s:'h',t:'سجّلي تاريخ نهاية الخدمة للمغادرين',why:`${und} مغادرة بدون تاريخ، فالدوران والاحتفاظ والتوقعات تطلع "غير متاح".`,data:[['مغادرات بدون تاريخ',und],['مؤشرات متوقفة','الدوران · الاحتفاظ · التوقعات']],act:'إضافة حقلي تاريخ وسبب نهاية الخدمة في ملف الموظف، وإكمالها للمغادرين.',src:['exit'],link:'#intelligence-data'});
+  if(tok){const a=HX.period(HX.d(T,-182),T,P),b=HX.period(HX.d(T,-365),HX.d(T,-183),P);
+    if(a.nX>=2&&a.turn>b.turn*1.3)push({k:'risk',s:'m',t:'الدوران يتسارع',why:`المغادرات في آخر 6 أشهر أعلى من الـ 6 أشهر اللي قبلها.`,data:[['آخر 6 أشهر',`${a.nX} · ${HX.nf(a.turn)}%`],['قبلها',`${b.nX} · ${HX.nf(b.turn)}%`]],act:'مراجعة أسباب المغادرة في الإدارات الأعلى دوراناً.',src:['emp','exit'],link:'#intelligence-people'});
+    const D=[...new Set(P.map(unit))].map(u=>{const g=P.filter(e=>unit(e)===u),p=HX.period(HX.d(T,-364),T,g);return{u,p}}).filter(x=>x.p.nX>=2).sort((x,y)=>y.p.turn-x.p.turn);
+    const all=HX.period(HX.d(T,-364),T,P);
+    if(D[0]&&D[0].p.turn>all.turn*1.25)push({k:'insight',s:'m',t:`${D[0].u} أعلى إدارة في الدوران`,why:`دورانها ${HX.nf(D[0].p.turn)}% مقابل ${HX.nf(all.turn)}% للشركة خلال 12 شهر.`,data:[['مغادرات الإدارة',D[0].p.nX],['متوسط عددها',HX.nf(D[0].p.avg)]],act:`مقابلات بقاء مع موظفي ${D[0].u} ومراجعة رواتبهم مقابل الوسيط.`,src:['emp','exit'],link:'#intelligence-health'});
+    if(all.hcS)push({k:'insight',s:'l',t:`صافي الحركة ${all.hc-all.hcS>=0?'+':''}${all.hc-all.hcS} موظف خلال 12 شهر`,why:`${all.nH} تعيين مقابل ${all.nX} مغادرة.`,data:[['التعيينات',all.nH],['المغادرات',all.nX]],src:['emp','exit'],link:'#intelligence-workforce'})}
+  const R=hxRisk(),hi=R.filter(r=>r.band==='مرتفع'),md=R.filter(r=>r.band==='متوسط');
+  if(hi.length||md.length){const f={},u={};for(const r of [...hi,...md]){for(const x of r.F){const k=x.includes('غياب')?'غياب متكرر':x.includes('مرفوض')?'طلبات إجازة مرفوضة':x;f[k]=(f[k]||0)+1}const n=unit(r.e);u[n]=(u[n]||0)+1}
+    const tf=Object.entries(f).sort((a,b)=>b[1]-a[1]).slice(0,2),tu=Object.entries(u).sort((a,b)=>b[1]-a[1])[0];
+    push({k:'risk',s:hi.length?'h':'m',t:`${hi.length} موظف بخطر مغادرة مرتفع و${md.length} متوسط`,why:`أكثر العوامل تكراراً: ${tf.map(x=>x[0]+' ('+x[1]+')').join('، ')}.`,data:[['أكثر إدارة',tu?`${tu[0]} · ${tu[1]}`:'—'],['طريقة الحساب','قواعد شفافة، ليست تعلّم آلي']],act:'مراجعة القائمة مع المدراء وجدولة مقابلات بقاء للمرتفع.',src:['emp','lv','pay'],link:'#intelligence-predictive'})}
+  const ce=cur.filter(e=>e.contract_end&&e.contract_end>=T&&e.contract_end<=HX.d(T,60)).sort((a,b)=>a.contract_end<b.contract_end?-1:1);
+  if(ce.length)push({k:'risk',s:'m',t:`${ce.length} عقود تنتهي خلال 60 يوم`,why:'العقد اللي ينتهي بدون قرار يتجدد تلقائياً أو يسبب فجوة.',data:[['أقربها',`${ce[0].full_name_ar} · ${fD(ce[0].contract_end)}`]],act:'قرار تجديد أو إنهاء لكل عقد قبل تاريخه بشهر.',src:['emp'],link:'#affairs-contracts'});
+  const ix=cur.filter(e=>e.id_expiry&&e.id_expiry<T),ie=cur.filter(e=>e.id_expiry&&e.id_expiry>=T&&e.id_expiry<=HX.d(T,30));
+  if(ix.length||ie.length)push({k:'risk',s:ix.length?'h':'m',t:ix.length?`${ix.length} هوية أو إقامة منتهية`:`${ie.length} هويات أو إقامات تنتهي خلال 30 يوم`,why:ix.length?'الإقامة المنتهية مخالفة نظامية وقد توقف خدمات المنشأة.':'التجديد يحتاج وقت للسداد والإجراءات.',data:[['منتهية',ix.length],['خلال 30 يوم',ie.length]],act:'تجديد عبر منصة مقيم وتحديث التاريخ في ملف الموظف.',src:['emp'],link:'#affairs-iqama'});
+  const pb=cur.filter(e=>e.status==='فترة تجربة'&&e.hire_date&&HX.d(e.hire_date,90)>=T&&HX.d(e.hire_date,90)<=HX.d(T,30));
+  if(pb.length)push({k:'rec',s:'m',t:`${pb.length} موظف تنتهي فترة تجربتهم خلال 30 يوم`,why:'فترة التجربة 90 يوماً حسب نظام العمل، والقرار لازم قبل نهايتها.',data:[['أقربهم',`${pb[0].full_name_ar} · ${fD(HX.d(pb[0].hire_date,90))}`]],act:'طلب تقييم من المدير المباشر وقرار تثبيت أو إنهاء.',src:['emp'],link:'#affairs-files'});
+  if((HX.baseL||L).length){const a=HX.period(HX.d(T,-90),T,P),b=HX.period(HX.d(T,-181),HX.d(T,-91),P);if(a.ab>=5&&a.abs>b.abs*1.3)push({k:'insight',s:'m',t:'الغياب ارتفع في آخر 3 أشهر',why:`معدل الغياب ${HX.nf(a.abs,2)}% مقابل ${HX.nf(b.abs,2)}% في الثلاث أشهر اللي قبلها.`,data:[['أيام الغياب',a.ab],['قبلها',b.ab]],act:'مراجعة الإدارات الأعلى غياباً في تحليلات الموظفين.',src:['lv'],link:'#intelligence-people'})}
+  const FL=[['الإدارة',e=>e.department_id],['المهنة',e=>e.occupation_group],['الراتب الأساسي',e=>Number(e.basic_salary)>0],['المدير المباشر',e=>e.manager_id]];
+  if(cur.length)for(const [n,f] of FL){const m=cur.filter(e=>!f(e)).length;if(m/cur.length>.2)push({k:'rec',s:'l',t:`أكملي حقل ${n} في ${m} ملف`,why:`${Math.round(m/cur.length*100)}% من الملفات بدون ${n}، وهذا يقلّل دقة المؤشرات المرتبطة فيه.`,data:[['مكتمل',`${cur.length-m} من ${cur.length}`]],act:`تحديث ${n} من ملفات الموظفين أو باستيراد Excel.`,src:['emp'],link:'#affairs-files'})}
+  if(saud.length&&saud.every(r=>sStat(r)[1]==='ok'))push({k:'insight',s:'l',t:'كل المهن تحقق نسب التوطين المطلوبة',why:'ما فيه مهنة تحت النسبة أو على الحافة.',data:[['المهن المتابعة',saud.length]],src:['taw'],link:'#tawteen-professions'});
+  const o={h:0,m:1,l:2};return X.sort((a,b)=>o[a.s]-o[b.s])};
+HX.KIND={risk:['خطر','low'],insight:['رؤية','ins'],rec:['توصية','rec']};HX.SEV={h:'أولوية عالية',m:'متوسطة',l:'منخفضة'};
+HX.insCard=x=>{const S=HX.srcMap();return`<article class="hxi k-${x.k} s-${x.s}" data-k="${x.k}"><div class="hxih"><span class="hxc ${HX.KIND[x.k][1]}"><i></i>${HX.KIND[x.k][0]}</span><small>${HX.SEV[x.s]}</small></div><h3>${escH(x.t)}</h3>
+<dl><div><dt>السبب</dt><dd>${escH(x.why)}</dd></div><div><dt>البيانات الداعمة</dt><dd class="hxid">${x.data.map(d=>`<span><small>${escH(d[0])}</small><b>${escH(String(d[1]))}</b></span>`).join('')}</dd></div>${x.act?`<div><dt>الإجراء المقترح</dt><dd>${escH(x.act)}</dd></div>`:''}</dl>
+<div class="hxif"><span class="hxis">${x.src.map(k=>S[k]?`<span class="hxc ${HX.S[S[k].st][1]}"><i></i>${escH(S[k].n)}</span>`:'').join('')}</span><a href="${x.link}">التفاصيل ←</a></div></article>`};
+HX.insV=(lim)=>{const X=HX.insights(),c=k=>X.filter(x=>x.k===k).length,L2=lim?X.slice(0,lim):X;
+  return`<section class="icx-p hxins" data-f="all"><h2>الرؤى والمخاطر والتوصيات <span class="icx-r">محسوبة من بياناتك الفعلية · آخر تحديث ${HX.at()}</span></h2>
+${lim?'':`<div class="hxtabs" role="tablist">${[['all','الكل',X.length],['risk','المخاطر',c('risk')],['insight','الرؤى',c('insight')],['rec','التوصيات',c('rec')]].map((t,i)=>`<button type="button" role="tab" class="hxtab${i?'':' on'}" data-insf="${t[0]}">${t[1]}<span>${t[2]}</span></button>`).join('')}</div>`}
+${L2.length?`<div class="hxig">${L2.map(HX.insCard).join('')}</div>`:'<p class="muted">ما فيه مخاطر أو توصيات حالياً. بنعرض هنا أي تغيير أول ما يظهر في البيانات.</p>'}
+${lim&&X.length>lim?`<a class="btn hxmore" href="#intelligence">كل الرؤى (${X.length}) في مركز التحليلات الذكية ←</a>`:''}</section>`};
+
 const IXSRC=()=>{const M=HX.srcMap(),o={};for(const k of ['emp','lv','taw','att','perf','eng','exit','pay','org','skill','hist']){const x=M[k];o[k]=[x.n,x.st==='on'||x.st==='part',x.c,x.st]}return o};
 const IXM=[
 ['health','Organizational Health','صحة المنظمة','مؤشر مركّب يقيس متانة المنظمة من الاحتفاظ بالموظفين والأداء والارتباط والهيكل، ويبيّن أي إدارة تحتاج تدخل.',['وش مستوى صحة المنظمة اليوم مقارنة بالربع الماضي؟','أي إدارة صحتها أضعف، وليش؟','وش العامل الأكثر تأثيراً على الصحة؟'],['emp','perf','eng','exit','org'],['مؤشر الصحة المركّب (0–100)','المؤشرات الفرعية: الاحتفاظ، الأداء، الارتباط، الهيكل','مقارنة الإدارات','اتجاه المؤشر عبر الزمن']],
@@ -1190,7 +1361,7 @@ const IXM=[
 ['executive','Executive Insights','الرؤى التنفيذية','ملخص استراتيجي للإدارة العليا ومجلس الإدارة: أهم المخاطر والفرص والقرارات المطلوبة، بلغة الأعمال وربط بالأثر المالي.',['وش أهم 3 قرارات موارد بشرية هالشهر؟','كم تكلفنا القوى العاملة، وكم ترجع؟','جهّز لي ملخص لمجلس الإدارة'],['emp','lv','taw','pay','perf'],['الملخص التنفيذي','أهم المخاطر والفرص','الأثر المالي للقوى العاملة','تقرير المجلس القابل للتصدير']]];
 const ixReady=m=>{const S=IXSRC(),c=m[5].filter(k=>S[k][1]).length;return[c,m[5].length]};
 const ixSrcList=m=>{const S=IXSRC();return m[5].map(k=>{const s=S[k];return`<li class="${s[1]?'on':''} hx-${s[3]}"><i></i><span>${s[0]}</span><small>${HX.S[s[3]][0]}${s[2]?' · '+s[2]+' سجل':''}</small></li>`}).join('')};
-const intelV=sub=>{const VW={health:ohV,people:paV,workforce:wfV,executive:exV,predictive:pdV};if(sub==='data')return HX.dataV();if(VW[sub]){const h=HX.inject(HX.scope(()=>VW[sub]()),sub);const i=h.lastIndexOf('</div>');return h.slice(0,i)+ixLinks(sub)+h.slice(i)}const m=IXM.find(x=>x[0]===sub);
+const intelV=sub=>{const VW={health:ohV,people:paV,workforce:wfV,executive:exV,predictive:pdV};if(sub==='data')return HX.dataV();if(VW[sub]){let h0=HX.scope(()=>VW[sub]());if(sub==='health'){const ex=HX.scope(()=>HX.healthV()),k=h0.indexOf('</header>');h0=k>-1?h0.slice(0,k+9)+ex+h0.slice(k+9):ex+h0}const h=HX.inject(h0,sub);const i=h.lastIndexOf('</div>');return h.slice(0,i)+ixLinks(sub)+h.slice(i)}const m=IXM.find(x=>x[0]===sub);
 if(m){const [c,t]=ixReady(m);return`<div class="icx"><nav class="crumb" aria-label="المسار"><a href="#intelligence">مركز التحليلات الذكية</a> ‹ <span>${m[1]}</span></nav>
 <header class="icx-h"><span class="icx-ic big">${ixi(m[0],30)}</span><div><span class="icx-en">${m[1]}</span><h1>${m[2]}</h1><p>${m[3]}</p></div></header>
 <div class="icx-g2"><section class="icx-p"><h2>الأسئلة اللي بيجاوبها</h2><ul class="icx-q">${m[4].map(q=>`<li>${q}</li>`).join('')}</ul></section>
@@ -1202,8 +1373,10 @@ return HX.inject(`<div class="icx">
 <header class="icx-hero"><div><span class="icx-tag">خمس وحدات مترابطة · من بياناتك</span><h1>HUMIQ <span>مركز التحليلات الذكية</span></h1><p>مركز القرار الاستراتيجي لبيانات الموارد البشرية. خمس وحدات تحوّل بيانات شركتك إلى فهم وتوقعات وقرارات، كل وحدة تعمل لما تكتمل بياناتها.</p></div>
 <div class="icx-rd"><small>مصادر البيانات المتصلة</small><b class="num">${con}<span>/${tot}</span></b><div class="icx-bar"><i style="width:${Math.round(con/tot*100)}%"></i></div><small>${emps.length} موظف · ${L.length} طلب إجازة · ${rules.length} قرار توطين</small></div></header>
 <section class="icx-p hxkp"><h2>المؤشرات الموحّدة <span class="icx-r">نفس التعريف في كل الوحدات · <a href="#intelligence-data">القاموس</a></span></h2><div class="hxkg">${KS.map(k=>`<div class="hxk ${k.st==='na'?'empty':k.st}"><small>${k.n}</small><b class="num">${HX.fmt(k,k.val)}</b><span>${escH(k.why||HX.S[k.st==='na'?'empty':k.st][0])}</span></div>`).join('')}</div></section>
+${HX.insV()}
+<h2 class="icx-st" style="margin:20px 2px 10px">وحدات الذكاء</h2>
 <div class="icx-grid">${IXM.map((m,i)=>{const [c,t]=ixReady(m);return`<a class="icx-card${i===0?' wide':''}" href="#intelligence-${m[0]}"><div class="icx-ct"><span class="icx-ic">${ixi(m[0])}</span><span class="icx-st2 ok">تعمل · ${c===t?'بيانات مكتملة':'بيانات جزئية'}</span></div><span class="icx-en">${m[1]}</span><h2>${m[2]}</h2><p>${m[3]}</p><div class="icx-cf"><div class="icx-bar sm"><i style="width:${Math.round(c/t*100)}%"></i></div><small>جاهزية البيانات ${c} من ${t}</small><span class="icx-go">افتح الوحدة ←</span></div></a>`}).join('')}</div>
-${ixMap()}<section class="icx-p" style="margin-top:16px"><h2>مصادر البيانات <a class="btn hxdl" href="#intelligence-data">تفاصيل طبقة البيانات ←</a></h2><ul class="icx-src cols">${Object.values(S).map(s=>`<li class="${s[1]?'on':''} hx-${s[3]}"><i></i><span>${s[0]}</span><small>${HX.S[s[3]][0]}${s[2]?' · '+s[2]+' سجل':''}</small></li>`).join('')}</ul></section>
+<details class="icx-p hxmapd"><summary>خريطة الترابط بين الوحدات</summary>${ixMap()}</details><section class="icx-p" style="margin-top:16px"><h2>مصادر البيانات <a class="btn hxdl" href="#intelligence-data">تفاصيل طبقة البيانات ←</a></h2><ul class="icx-src cols">${Object.values(S).map(s=>`<li class="${s[1]?'on':''} hx-${s[3]}"><i></i><span>${s[0]}</span><small>${HX.S[s[3]][0]}${s[2]?' · '+s[2]+' سجل':''}</small></li>`).join('')}</ul></section>
 <p class="icx-note">كل الأرقام في Intelligence Center محسوبة من HR Core بتعريف موحّد. أي مؤشر بياناته ناقصة يظهر "غير متاح" مع السبب، والتوقعات مرفقة بنطاق ومستوى ثقة.</p></div>`,'center')};
 
 let depts=[],ohDim='dept',ohVal='all',ohPer='12';
@@ -1575,6 +1748,7 @@ V.addEventListener('change',e=>{const t=e.target,id=t.id;if(!id||!id.startsWith(
   else if(id==='hx-from')F.from=t.value;else if(id==='hx-to')F.to=t.value;else if(id==='hx-dept')F.dept=t.value;else if(id==='hx-loc')F.loc=t.value;else if(id==='hx-st')F.st=t.value;
   HX.save();render()});
 V.addEventListener('click',e=>{if(e.target.closest('[data-act="hx-reset"]')){HX.reset();render()}});
+V.addEventListener('click',e=>{const b=e.target.closest('[data-insf]');if(!b)return;const w=b.closest('.hxins');w.dataset.f=b.dataset.insf;for(const t of w.querySelectorAll('[data-insf]'))t.classList.toggle('on',t===b)});
 V.addEventListener('change',e=>{if(e.target.id==='px-g'){PX.g=e.target.value;render()}});
 V.addEventListener('click',e=>{const a=e.target.closest('[data-pxj]');if(a){e.preventDefault();document.getElementById('px-'+a.dataset.pxj)?.scrollIntoView({behavior:'smooth',block:'start'})}});
 /* ===== Shared history + forecast (used by 04, 05, 06) ===== */
